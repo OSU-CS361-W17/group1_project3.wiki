@@ -1,12 +1,12 @@
 1. Initialize Repository (2/27)
-    * Import Project 2 repo to Project 3
+    * Import Project 2 repo to Project 3 (Daniel)
 
 2. Create a Sequence Diagram of Front-end/Back-end Communications (2/28)
     * Create a sequence diagram that represents all of the communications between the back-end (Model) and front-end (View) components
 
 3. Create 3 UML Class Diagrams for your solution (2/28)
-    * Current 
-    * Expected Changes 
+    * Current (Daniel)
+    * Expected Changes (Daniel)
     * Actual Changes
 
 4. Implement Changes (3/3)
