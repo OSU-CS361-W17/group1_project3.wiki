@@ -1,4 +1,4 @@
-**1. Initialize Repository** (2/27)
+**1. Initialize Repository (2/27)**
     * Import Project 2 repo to Project 3 (Daniel)
 
 **2. Create a Sequence Diagram of Front-end/Back-end Communications** (2/28)
