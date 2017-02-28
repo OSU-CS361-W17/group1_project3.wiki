@@ -1,15 +1,15 @@
-###1. Initialize Repository (2/27)
+1. Initialize Repository (2/27)
     * Import Project 2 repo to Project 3 (Daniel)
 
-###2. Create a Sequence Diagram of Front-end/Back-end Communications (2/28)
+2. Create a Sequence Diagram of Front-end/Back-end Communications (2/28)
     * Create a sequence diagram that represents all of the communications between the back-end (Model) and front-end (View) components
 
-###3. Create 3 UML Class Diagrams for your solution (2/28)
+3. Create 3 UML Class Diagrams for your solution (2/28)
     * Current (Daniel)
     * Expected Changes (Daniel)
     * Actual Changes
 
-###4. Implement Changes (3/3)
+4. Implement Changes (3/3)
     * Instead of having only military ships, add civilian ships as well.
     * Remove Cruiser and Destroyer ship types from the military ships.
     * Add Clipper (size: 3) and Dinghy (size: 1) ship types to the civilian ships.
