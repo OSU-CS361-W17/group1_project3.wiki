@@ -1,13 +1,13 @@
 1. Initialize Repository
-* Import Project 2 repo to Project 3
+    * Import Project 2 repo to Project 3
 
 2. Create a Sequence Diagram of Front-end/Back-end Communications
-* Create a sequence diagram that represents all of the communications between the back-end (Model) and front-end (View) components
+    * Create a sequence diagram that represents all of the communications between the back-end (Model) and front-end (View) components
 
 3. Create 3 UML Class Diagrams for your solution
-* Current 
-* Expected Changes 
-* Actual Changes
+    * Current 
+    * Expected Changes 
+    * Actual Changes
 
 4. Implement Changes
 * Instead of having only military ships, add civilian ships as well.
