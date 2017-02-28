@@ -16,4 +16,4 @@
     * Since civilian ships do not possess armor, they sink after taking only 1 hit regardless of their size.
     * Give the Battleship and Submarine ship types a stealth capability that allows them to evade scans.
 
-#Project due March 3
+**Project due March 3**
