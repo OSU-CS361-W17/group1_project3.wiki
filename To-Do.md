@@ -10,8 +10,8 @@
     * Actual Changes
 
 4. Implement Changes
-* Instead of having only military ships, add civilian ships as well.
-* Remove Cruiser and Destroyer ship types from the military ships.
-* Add Clipper (size: 3) and Dinghy (size: 1) ship types to the civilian ships.
-* Since civilian ships do not possess armor, they sink after taking only 1 hit regardless of their size.
-* Give the Battleship and Submarine ship types a stealth capability that allows them to evade scans.
+    * Instead of having only military ships, add civilian ships as well.
+    * Remove Cruiser and Destroyer ship types from the military ships.
+    * Add Clipper (size: 3) and Dinghy (size: 1) ship types to the civilian ships.
+    * Since civilian ships do not possess armor, they sink after taking only 1 hit regardless of their size.
+    * Give the Battleship and Submarine ship types a stealth capability that allows them to evade scans.
