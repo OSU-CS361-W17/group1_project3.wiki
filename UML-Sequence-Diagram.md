@@ -1,2 +1,1 @@
-![Sequence Diagram]()
-http://i.imgur.com/aKb4LRc.png
+![Sequence Diagram](http://i.imgur.com/hPMlvad.png)
