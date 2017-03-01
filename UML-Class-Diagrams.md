@@ -1,4 +1,4 @@
 ## Current
-http://imgur.com/aKb4LRc
+![Current Class Diagram](http://imgur.com/aKb4LRc)
 
 ## Expected
