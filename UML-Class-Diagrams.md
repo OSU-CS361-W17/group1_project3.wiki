@@ -1,4 +1,4 @@
 ## Current
-![Current Class Diagram](http://imgur.com/aKb4LRc)
+![Current Class Diagram](http://i.imgur.com/hPMlvad.png)
 
 ## Expected
