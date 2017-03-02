@@ -1,4 +1,3 @@
-###Today
-* Finish graphs
+###Welcome home everybody
 
 
