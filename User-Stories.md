@@ -8,3 +8,4 @@ As a user, I want to see civilian ships on the game making it harder overall. I 
 ###Daniel Kato
 
 ###Nick Wong
+As a user, I want to be able to hide my submarine & battleships in the scan function. This is implemented in the scan function by setting the scan results for each ship to false. This way if in the scan results, there is only those ships, there will be no results from scan.
