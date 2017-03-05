@@ -3,4 +3,4 @@
 
 ## Expected
 
-![Expected Class Diagram](http://imgur.com/QelJa2x)
+![Expected Class Diagram](http://i.imgur.com/QelJa2x.jpg)
