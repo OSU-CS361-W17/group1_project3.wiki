@@ -1,6 +1,7 @@
 ## Current
 The original design did not have civilian or stealth ships. It looked like this:
 ![Current Class Diagram](http://i.imgur.com/aKb4LRc.png)
+by Daniel Kato
 
 ## Expected
 The planned design had 1 inherited class. The ship types were stored in separate ArrayList<Coordinate> objects that could be differentiated in JavaScript. This design required extra loop structures for separating the ships by type and did not use inheritance to its potential.
