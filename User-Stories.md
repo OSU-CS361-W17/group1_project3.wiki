@@ -1,5 +1,5 @@
 ###Andrew Davis
-As a user, I want to be able to easily tell which ships are the warships, the civilian ships, and the stealth ships (when revealed). I enjoy the theme of the game and want to stick with it for adding the two new types of ships. Doing so will help me differentiate between what ships I am hitting or missing.
+As a user, I want to be able to easily tell which ships are the warships, the civilian ships, and the stealth ships (when revealed) After I place them on the board. I enjoy the theme of the game and want to stick with it for adding the two new types of ships. Doing so will help me differentiate between what ships I am hitting or missing.
   
 ###Jake Volkman
 As a user, I want to have 3 types of ships in the game: standard ships, civilian ships, and stealth ships.
